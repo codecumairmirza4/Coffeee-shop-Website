@@ -1,0 +1,111 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+  }
+  
+  .reviews-section {
+    background: linear-gradient(180deg, #323232,#282828, #1c1c1c);
+    padding: 60px 20px;
+  }
+  
+  .reviews-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .reviews-header h1 {
+    font-size: 2.8rem;
+    color: #c08946;
+    margin-bottom: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+  
+  .reviews-header p {
+    font-size: 1.1rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+  }
+  
+  .reviews-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding:  10px;
+  }
+  
+  .review-card {
+    background: #252424;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 20px 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .review-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .review-text p {
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    text-align: justify;
+  }
+  
+  .review-author {
+    text-align: right;
+  }s
+  
+  .review-author h4 {
+    font-size: 1.1rem;
+    color: #c08946;
+    margin: 0;
+  }
+  
+  .review-author p {
+    font-size: 0.9rem;
+    color: #ffffff;
+    margin: 0;
+  }
+  
+  .review-card {
+    animation: fadeInUp 20.0s ease-in-out;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .reviews-header h1 {
+      font-size: 2.2rem;
+    }
+  
+    .review-card {
+      padding: 15px 20px;
+    }
+  
+    .review-author h4 {
+      font-size: 1rem;
+    }
+  
+    .review-author p {
+      font-size: 0.8rem;
+    }
+  }
+  

@@ -1,0 +1,118 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #fff;
+    background: #323232;
+    margin: 0;
+    padding: 0;
+  }
+.hero-menu {
+    position: relative;
+    height: 50vh;
+    background: url("images/pexels-viktoria-alipatova-1083711-2074130.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .hero-overlay {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 2rem;
+    border-radius: 10px;
+  }
+  
+  .hero-overlay h1 {
+    font-size: 3rem;
+    color: #fff;
+  }
+  
+  .hero-overlay p {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    color: #ddd;
+  }
+  
+  .menu-section {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  .section-title {
+    font-size: 2.5rem;
+    color: #c08946;
+    margin-bottom: 2rem;
+  }
+  
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+  
+  .menu-card {
+    background: #232323;
+    padding: 1.5rem;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  }
+  
+  .menu-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.4);
+  }
+  
+  .menu-card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+  
+  .menu-card h3 {
+    letter-spacing: 2px;
+    font-size: 1.8rem;
+    color: #c08946;
+    margin-bottom: 1rem;
+  }
+  
+  .menu-card p {
+    letter-spacing: 2px;
+    color: #aaa;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .menu-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .menu-items li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0.5rem 0;
+    font-size: 1.1rem;
+  }
+  
+  .buy-btn {
+    background: linear-gradient(45deg, #c08946, #a06530);
+    color: #fff;
+    border: none;
+    padding: 0.3rem 0.8rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .buy-btn:hover {
+    background: linear-gradient(45deg, #a06530, #c08946);
+    transform: scale(1.1);
+  }
